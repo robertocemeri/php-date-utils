@@ -1,0 +1,27 @@
+{
+    "name": "robertocemeri/date-utils",
+    "description": "A simple and lightweight PHP library for date and time operations with timezone support",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Roberto Cemeri",
+            "email": "robertocemeri29@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "RobertoCemeri\\DateUtils\\": "src/"
+        }
+    },
+    "keywords": [
+        "date",
+        "time",
+        "timezone",
+        "datetime",
+        "utility"
+    ]
+}
