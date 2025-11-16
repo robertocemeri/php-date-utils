@@ -26,31 +26,27 @@ use function RobertoCemeri\DateUtils\{
 
 // Get current date
 echo currentDate(); // "2024-01-15"
-echo currentDate('d/m/Y'); // "15/01/2024"
+echo currentDate('DD/MM/YYYY'); // "15/01/2024"
 
 // Get current year
 echo currentYear(); // 2024
 
 // Get current time
 echo currentTime(); // "14:30:25"
-echo currentTime('H:i'); // "14:30"
+echo currentTime('HH:mm'); // "14:30"
 ```
 
 ### Advanced Usage with Timezone
 
 ```php
 <?php
-use function RobertoCemeri\DateUtils\createDateUtils;
+require_once 'vendor/autoload.php';
 
-// Create instance with timezone
-$dateUtils = createDateUtils('America/New_York');
+use RobertoCemeri\DateUtils\DateUtils;
 
-echo $dateUtils->currentDate(); // "2024-01-15"
-echo $dateUtils->currentTime(); // "09:30:25" (EST)
-
-// Change timezone
-$dateUtils->setTimezone('UTC');
-echo $dateUtils->currentDateTime(); // "2024-01-15 14:30:25"
+$utils = new DateUtils();
+echo $utils->currentDate(); // "2024-01-15"
+echo $utils->currentYear(); // 2024
 ```
 
 ### Class-based Usage

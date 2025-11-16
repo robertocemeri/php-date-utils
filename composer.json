@@ -15,7 +15,10 @@
     "autoload": {
         "psr-4": {
             "RobertoCemeri\\DateUtils\\": "src/"
-        }
+        },
+        "files": [
+            "src/helpers.php"
+        ]
     },
     "keywords": [
         "date",
