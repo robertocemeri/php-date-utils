@@ -3,6 +3,7 @@
     "description": "A simple and lightweight PHP library for date and time operations with timezone support",
     "type": "library",
     "license": "MIT",
+    "version": "1.0.0",
     "authors": [
         {
             "name": "Roberto Cemeri",
